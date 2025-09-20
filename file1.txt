@@ -1,0 +1,7 @@
+practicing 
+
+push
+
+commit -m "description"
+
+stage git add .
