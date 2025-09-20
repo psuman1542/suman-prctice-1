@@ -1,7 +1,7 @@
-practicing 
+practicing my self
 
 push
 
-commit -m "description"
+commited commit -m "description"
 
 stage git add .
